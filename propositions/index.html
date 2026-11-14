@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propositions de site — Françoise Joudrier</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { --bg: #f3efe7; --ink: #1b1917; --soft: #5d574f; --red: #d9481c; --line: #d6cfc2; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(100% - 2.5rem, 1200px); margin: 0 auto; padding: 3.5rem 0 4rem; }
+    h1 { font: 700 clamp(2rem, 5vw, 3.2rem)/1.05 Georgia, serif; margin: 0; letter-spacing: -.02em; }
+    .lead { max-width: 62ch; color: var(--soft); margin: 1rem 0 2.8rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.6rem; }
+    .card { display: flex; flex-direction: column; background: #fffdf8; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+    .card:hover, .card:focus-visible { transform: translateY(-4px); box-shadow: 0 24px 40px -24px rgba(40,30,20,.45); }
+    .card:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+    .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; display: block; border-bottom: 1px solid var(--line); }
+    .card div { padding: 1.3rem 1.4rem 1.5rem; }
+    .tag { font: 600 .75rem/1 system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+    h2 { font: 700 1.5rem/1.2 Georgia, serif; margin: .5rem 0 .6rem; }
+    .card p { margin: 0; color: var(--soft); font-size: .98rem; }
+    .go { margin-top: 1rem !important; color: var(--ink) !important; font-weight: 600; }
+    .note { margin-top: 3rem; padding: 1.2rem 1.4rem; border-left: 3px solid var(--red); background: #fffdf8; color: var(--soft); max-width: 75ch; }
+    .note a { color: var(--ink); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Trois propositions pour le site de Françoise Joudrier</h1>
+  <p class="lead">Même contenu, même newsletter, trois partis pris visuels. Chaque version fonctionne sur téléphone et ordinateur, avec une visionneuse pour agrandir les peintures.</p>
+
+  <div class="grid">
+    <a class="card" href="atelier/">
+      <img src="commun/apercu-atelier.jpg" width="960" height="600" alt="Aperçu de la proposition Atelier">
+      <div>
+        <span class="tag">Proposition A</span>
+        <h2>Atelier</h2>
+        <p>Papier plâtre, encre et vermillon. Les toiles sont « scotchées » de travers comme au mur de l’atelier, et un trait de pinceau entoure « Peintures ». Chaleureux, artisanal, très lisible.</p>
+        <p class="go">Voir la proposition →</p>
+      </div>
+    </a>
+    <a class="card" href="nuit/">
+      <img src="commun/apercu-nuit.jpg" width="960" height="600" alt="Aperçu de la proposition Nuit">
+      <div>
+        <span class="tag">Proposition B</span>
+        <h2>Nuit</h2>
+        <p>Fond noir de galerie, photo de l’atelier en plein écran, grands titres élégants. Les peintures défilent horizontalement comme une cimaise. Les années d’exposition sont géantes, en contour.</p>
+        <p class="go">Voir la proposition →</p>
+      </div>
+    </a>
+    <a class="card" href="collage/">
+      <img src="commun/apercu-collage.jpg" width="960" height="600" alt="Aperçu de la proposition Collage">
+      <div>
+        <span class="tag">Proposition C</span>
+        <h2>Collage</h2>
+        <p>Le plus décalé : aplats de couleurs prélevés dans les toiles, typographie large, pastille « Prix Fondation Taylor » qui tourne, bandeau défilant des séries. Le texte reste noir sur fond clair.</p>
+        <p class="go">Voir la proposition →</p>
+      </div>
+    </a>
+  </div>
+
+  <p class="note">Le site actuel reste intact à la racine (<a href="../">index.html</a>). Une fois la proposition choisie, elle remplacera la page d’accueil. Pour la newsletter, voir le mode d’emploi dans <code>newsletter/LISEZMOI.md</code>.</p>
+</main>
+</body>
+</html>
