@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  PAGE POLITIQUE DE CONFIDENTIALITÉ (RGPD)
+
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
+  - Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
+
+  Un bloc "rubrique" contient un titre, puis dans l'ordre voulu :
+  - texte       : un paragraphe
+  - ligne       : une ligne dans une liste à puces
+  - information : un intitulé et sa valeur
+
+  La balise "mail" est remplacée par l'adresse écrite dans contact.xml : laissez-la vide.
+
+  Cette page décrit ce que le site fait réellement. Si vous changez de service
+  de newsletter ou ajoutez un outil (statistiques, boutique...), mettez-la à jour.
+-->
+<confidentialite>
+  <titre>
+    Politique de confidentialité
+  </titre>
+
+  <rubrique>
+    <titre>
+      Responsable du traitement
+    </titre>
+    <texte>
+      Françoise Joudrier est responsable du traitement des données personnelles recueillies sur ce site.
+      Contact :
+      <mail>
+      </mail>
+    </texte>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Inscription à la newsletter
+    </titre>
+    <information>
+      <intitule>
+        Données
+      </intitule>
+      <valeur>
+        Adresse e-mail (obligatoire), prénom et nom (facultatifs), date de l'inscription et de sa confirmation
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Finalité
+      </intitule>
+      <valeur>
+        Vous envoyer des nouvelles des peintures et des expositions de Françoise Joudrier
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Base légale
+      </intitule>
+      <valeur>
+        Votre consentement (article 6.1.a du RGPD). Vous pouvez le retirer à tout moment, par le lien de désinscription présent dans chaque message ou par e-mail.
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Durée de conservation
+      </intitule>
+      <valeur>
+        Jusqu'à votre désinscription et, au plus tard, trois ans après votre dernier contact. L'adresse d'une personne désinscrite peut être conservée dans une liste d'opposition, dans le seul but de ne plus lui écrire.
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Destinataires
+      </intitule>
+      <valeur>
+        Françoise Joudrier et son prestataire d'envoi, Brevo (SAS, 17 rue Salneuve, 75017 Paris), qui agit comme sous-traitant. Brevo indique héberger les données dans l'Union européenne. Si l'un de ses propres prestataires intervient hors de l'Union européenne, le transfert est encadré par les clauses contractuelles types de la Commission européenne.
+      </valeur>
+    </information>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Messages envoyés par e-mail
+    </titre>
+    <information>
+      <intitule>
+        Données
+      </intitule>
+      <valeur>
+        Votre adresse e-mail et le contenu de votre message
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Finalité
+      </intitule>
+      <valeur>
+        Vous répondre
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Base légale
+      </intitule>
+      <valeur>
+        L'intérêt légitime à répondre aux personnes qui nous écrivent (article 6.1.f du RGPD)
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Durée de conservation
+      </intitule>
+      <valeur>
+        Trois ans au plus après le dernier échange
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Destinataires
+      </intitule>
+      <valeur>
+        Françoise Joudrier et le service de messagerie Gmail (Google), qui peut traiter des données aux États-Unis dans le cadre du Data Privacy Framework
+      </valeur>
+    </information>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Hébergement du site
+    </titre>
+    <information>
+      <intitule>
+        Données
+      </intitule>
+      <valeur>
+        Adresse IP et données techniques de connexion
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Finalité
+      </intitule>
+      <valeur>
+        Afficher le site et assurer sa sécurité
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Base légale
+      </intitule>
+      <valeur>
+        L'intérêt légitime à fournir un site accessible et sécurisé (article 6.1.f du RGPD)
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Durée de conservation
+      </intitule>
+      <valeur>
+        Fixée par l'hébergeur. Françoise Joudrier n'a pas accès à ces données.
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Destinataires
+      </intitule>
+      <valeur>
+        GitHub, Inc. (États-Unis), dans le cadre du Data Privacy Framework et des clauses contractuelles types
+      </valeur>
+    </information>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Vidéo YouTube
+    </titre>
+    <texte>
+      La vidéo de la page d'accueil ne se charge que si vous cliquez pour la lancer. Aucune donnée n'est transmise à YouTube avant ce clic.
+    </texte>
+    <texte>
+      En la lançant, vous acceptez que YouTube (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande) reçoive votre adresse IP et dépose des cookies ou des traceurs sur votre appareil. Pour retirer votre accord, rechargez la page et effacez les cookies de YouTube dans les réglages de votre navigateur.
+    </texte>
+    <texte>
+      Politique de Google : https://policies.google.com/privacy
+    </texte>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Cookies
+    </titre>
+    <texte>
+      Ce site ne dépose aucun cookie et n'utilise aucun outil de statistiques ou de publicité. C'est pourquoi il n'affiche pas de bandeau de consentement. Seul le lancement de la vidéo YouTube peut entraîner le dépôt de cookies, comme indiqué ci-dessus.
+    </texte>
+    <texte>
+      Les liens vers Facebook et Instagram sont de simples liens : ces services ne reçoivent des données que si vous cliquez dessus.
+    </texte>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Vos droits
+    </titre>
+    <texte>
+      Vous disposez des droits suivants sur vos données :
+    </texte>
+    <ligne>
+      accès, rectification et effacement
+    </ligne>
+    <ligne>
+      limitation du traitement et opposition
+    </ligne>
+    <ligne>
+      portabilité des données que vous avez fournies
+    </ligne>
+    <ligne>
+      retrait de votre consentement à tout moment, sans effet sur les envois déjà réalisés
+    </ligne>
+    <ligne>
+      définition de directives sur le sort de vos données après votre décès
+    </ligne>
+    <texte>
+      Pour les exercer, écrivez à
+      <mail>
+      </mail>
+      . Une réponse vous est donnée dans un délai d'un mois.
+    </texte>
+    <texte>
+      Vous pouvez aussi adresser une réclamation à la CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, https://www.cnil.fr/fr/plaintes
+    </texte>
+    <texte>
+      Vos données ne sont ni vendues, ni utilisées pour une décision automatisée ou un profilage.
+    </texte>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Mise à jour
+    </titre>
+    <texte>
+      Dernière mise à jour : 26 décembre 2026.
+    </texte>
+  </rubrique>
+</confidentialite>

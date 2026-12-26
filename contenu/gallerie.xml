@@ -30,7 +30,7 @@
   POUR RETIRER UN TABLEAU : supprimez son bloc en entier.
 
   LES BALISES
-  - titre     : le titre affiché sous le tableau. Peut rester vide.
+  - titre     : le titre affiché avec la grande image. Peut rester vide.
   - miniature : la petite image affichée dans la galerie. Peut rester vide :
                 la grande image est alors affichée en réduit.
   - grande    : la grande image, affichée quand on clique. Obligatoire.
@@ -40,7 +40,7 @@
 -->
 <gallerie>
   <titre>
-    PEINTURES
+    Peintures
   </titre>
 
   <tableau>

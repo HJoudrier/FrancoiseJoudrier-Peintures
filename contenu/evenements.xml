@@ -7,6 +7,8 @@
   - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
     décalé de deux espaces.
 
+  La balise "menu" contient le nom de la section dans le menu.
+
   POUR AJOUTER UNE EXPOSITION
   Copiez un bloc "exposition" en entier et collez-le dans le bloc de son année.
   Le lieu s'affiche en gras, suivi des détails.
@@ -31,18 +33,22 @@
 
   AUTRES CONTENUS D'UN BLOC "rubrique"
   - titre : l'intitulé de la rubrique
-  - ligne : une ligne dans une liste (expositions collectives)
+  - ligne : une ligne dans une liste à dérouler (expositions collectives)
   - texte : un texte simple. Un retour à la ligne dans le texte donne
             un retour à la ligne sur le site.
 -->
 <evenements>
   <titre>
-    ÉVÈNEMENTS
+    Évènements
   </titre>
+
+  <menu>
+    Expositions
+  </menu>
 
   <rubrique>
     <titre>
-      EXPOSITIONS / EXHIBITIONS :
+      Expositions / Exhibitions
     </titre>
 
     <annee>
@@ -90,7 +96,7 @@
 
   <rubrique>
     <titre>
-      EXPOSITIONS PERSONNELLES 2010-2023 / SOLO EXHIBITIONS 2010-2023 :
+      Expositions personnelles 2010-2023 / Solo exhibitions 2010-2023
     </titre>
 
     <annee>
@@ -352,7 +358,7 @@
 
   <rubrique>
     <titre>
-      EXPOSITIONS COLLECTIVES 2007-2023/ GROUP EXHIBITIONS 2007-2023 :
+      Expositions collectives 2007-2023 / Group exhibitions 2007-2023
     </titre>
     <ligne>
       Château Alba - Alba la Romaine 07
@@ -448,7 +454,7 @@
 
   <rubrique>
     <titre>
-      INTERVENTIONS / CONTRIBUTIONS :
+      Interventions / Contributions
     </titre>
     <texte>
       2007 - 2008 Ecoles Piolenc (84) L'Enfance de l'Art
@@ -457,7 +463,7 @@
 
   <rubrique>
     <titre>
-      ILLUSTRATIONS :
+      Illustrations
     </titre>
     <texte>
       Editions l'Ecole des Loisirs (collection Archimède) "Un moment lumineux"/Auteur JP Verdet
@@ -466,7 +472,7 @@
 
   <rubrique>
     <titre>
-      ACQUISITIONS :
+      Acquisitions
     </titre>
     <texte>
       FIAA Le Mans

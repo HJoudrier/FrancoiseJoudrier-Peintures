@@ -1,69 +1,240 @@
-body {font-family: "Lato", sans-serif}
+/* Design « Mur blanc » */
 
-/* Textes venant des fichiers XML : un retour à la ligne dans le fichier s'affiche sur le site */
+/* Polices hébergées sur le site : aucune donnée n'est envoyée à Google */
+@font-face {font-family: "Hanken Grotesk"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url(../polices/hanken-grotesk-latin-wght-normal.woff2) format("woff2")}
+@font-face {font-family: "Hanken Grotesk"; font-style: italic; font-weight: 100 900; font-display: swap;
+  src: url(../polices/hanken-grotesk-latin-wght-italic.woff2) format("woff2")}
+@font-face {font-family: "Hanken Grotesk"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url(../polices/hanken-grotesk-latin-ext-wght-normal.woff2) format("woff2"); unicode-range: U+100-130, U+132-151, U+154-2BA, U+1E00-1E9F}
+@font-face {font-family: "Hanken Grotesk"; font-style: italic; font-weight: 100 900; font-display: swap;
+  src: url(../polices/hanken-grotesk-latin-ext-wght-italic.woff2) format("woff2"); unicode-range: U+100-130, U+132-151, U+154-2BA, U+1E00-1E9F}
+
+:root {
+  --bg: #fff;
+  --ink: #1a1a1a;
+  --soft: #6a6965;
+  --line: #e3e1dd;
+  --acc: #b8426f;
+}
+
+/* Base */
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+html {scroll-behavior: smooth; scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%}
+body {
+  margin: 0;
+  padding-bottom: calc(58px + env(safe-area-inset-bottom));
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.125rem/1.65 "Hanken Grotesk", system-ui, sans-serif;
+  overflow-wrap: break-word; /* coupe les mots trop longs pour l'écran */
+}
+img {display: block; max-width: 100%; height: auto}
+a {color: inherit}
+button {font: inherit; color: inherit; cursor: pointer}
+:focus-visible {outline: 3px solid var(--acc); outline-offset: 3px}
+h2 {margin: 0 0 1.5rem; font-weight: 600; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.1}
+h3 {margin: 0; font-weight: 600; font-size: 1.2rem; line-height: normal}
+hr {margin: 2rem 0; border: 0; border-top: 1px solid var(--line)}
+
+.w {max-width: 44rem; margin: auto; padding: 4.5rem 1.25rem}
+.soft {color: var(--soft)}
+.sig {text-align: right; color: var(--soft)}
+.ctr {text-align: center}
+.petit {font-size: 1rem}
+/* Un retour à la ligne dans un fichier XML s'affiche sur le site */
 .texte-libre {white-space: pre-line}
 
-.contenu {margin-top: 48px}
-.contenu:empty {display: none}
-.rubrique + .rubrique {margin-top: 48px}
-
-.accueil-image {width: 100%}
-.video {display: block; width: 100%; height: 600px; border: 0}
-
-/* Galerie de miniatures */
-.galerie {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(240px, 45%), 1fr));
-  gap: 32px 24px;
-}
-.galerie button {
-  display: flex;
-  flex-direction: column;
+.btn {
+  display: inline-flex;
   align-items: center;
-  width: 100%;
+  justify-content: center;
+  min-height: 52px;
+  padding: .7rem 1.2rem;
+  border: 2px solid currentColor;
+  border-radius: 99px;
+  background: none;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.btn:hover {background: var(--ink); color: var(--bg)}
+.btn:disabled {opacity: .35; pointer-events: none}
+
+/* En-tête et menu (en bas de l'écran sur téléphone) */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .7rem 1.1rem;
+  background: var(--bg);
+}
+.nom {font-weight: 600; font-size: 1.15rem; line-height: normal; text-decoration: none}
+nav {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 30;
+  display: flex;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+nav a {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 58px;
+  padding: .2rem;
+  font-size: .78rem;
+  text-align: center;
+  text-decoration: none;
+}
+nav a[aria-current] {font-weight: 700; box-shadow: inset 0 3px var(--acc)}
+
+/* Accueil */
+.tete {max-width: 70rem; margin: auto; padding: 1rem 1.1rem 0}
+.tete img {width: 100%; max-height: 72svh; object-fit: cover; object-position: 50% 40%}
+.tete h1 {
+  width: min-content; /* un mot par ligne */
+  margin: 1.2rem 0 .6rem;
+  font-weight: 300;
+  font-size: clamp(2.8rem, 12vw, 6.5rem);
+  line-height: .95;
+  letter-spacing: -.025em;
+}
+.tete p {margin: 0 0 1.4rem}
+
+/* Mur de peintures */
+.mur-titre {padding-bottom: 2rem}
+.mur {display: flex; flex-wrap: wrap; gap: 8px; padding: 0 8px}
+.mur::after {content: ""; flex-grow: 1e6}
+.mur button {
+  --r: 1; /* largeur / hauteur de l'image, donnée par js/site.js */
+  flex: calc(var(--r) * 100) 1 calc(var(--r) * 190px);
+  aspect-ratio: var(--r);
   padding: 0;
   border: 0;
-  background: none;
-  color: inherit;
-  cursor: zoom-in;
+  background: #efeeec;
+  outline: 1px solid #0000001f;
+  outline-offset: -1px;
+  overflow: hidden;
 }
-.galerie img {width: 100%; height: 200px; object-fit: contain; transition: opacity .2s}
-.galerie button:hover img {opacity: .8}
-.galerie button:focus-visible, .visionneuse button:focus-visible {outline: 2px solid #fff; outline-offset: 4px}
-.galerie .legende {margin-top: 8px}
-.galerie .manquante {display: flex; align-items: center; min-height: 200px; opacity: .7; overflow-wrap: anywhere}
+.mur button:focus-visible {outline: 3px solid var(--acc); outline-offset: 3px}
+.mur img {width: 100%; height: 100%; object-fit: cover; transition: transform .5s}
+.mur span {display: block; padding: 1rem; font-size: 1rem; overflow-wrap: anywhere}
+@media (hover: hover) {
+  .mur:hover button {opacity: .5; transition: opacity .3s}
+  .mur button:hover {opacity: 1}
+  .mur button:hover img {transform: scale(1.03)}
+}
 
-/* Grande image affichée au clic */
-.visionneuse {
+/* Peinture en grand */
+dialog {
+  position: fixed;
   width: 100%;
   height: 100%;
   max-width: none;
   max-height: none;
-  padding: 56px 64px;
+  padding: 0;
   border: 0;
-  background: rgba(0, 0, 0, .94);
-  color: #fff;
+  background: var(--bg);
+  color: var(--ink);
 }
-.visionneuse[open] {display: flex; flex-direction: column; align-items: center; justify-content: center}
-.visionneuse img {min-height: 0; max-width: 100%; max-height: 100%; object-fit: contain}
-.visionneuse p {margin: 12px 0 0}
-.visionneuse button {
-  position: absolute;
-  width: 48px;
-  height: 48px;
-  border: 0;
-  background: none;
-  color: #fff;
-  font-size: 32px;
-  line-height: 1;
+dialog[open] {display: flex; flex-direction: column}
+dialog img {flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain}
+dialog p {margin: auto; padding: 1rem; text-align: center; overflow-wrap: anywhere}
+dialog img:not([hidden]) + p {margin: 0; padding: .8rem 1rem 0}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .8rem;
+  padding: .8rem .8rem calc(.8rem + env(safe-area-inset-bottom));
 }
-.visionneuse .fermer {top: 4px; right: 8px}
-.visionneuse .precedent {left: 8px; top: calc(50% - 24px)}
-.visionneuse .suivant {right: 8px; top: calc(50% - 24px)}
+.bar output {min-width: 4.5rem; text-align: center}
+.fm {position: absolute; top: calc(.8rem + env(safe-area-inset-top)); right: .8rem; background: #fffe}
 
-@media (max-width: 600px) {
-  .galerie {gap: 24px 16px}
-  .galerie img, .galerie .manquante {height: 140px; min-height: 0}
-  .visionneuse {padding: 56px 8px 64px}
-  .visionneuse .precedent, .visionneuse .suivant {top: auto; bottom: 8px}
+/* Expositions */
+.gp {margin: 3rem 0 1rem}
+.gp:first-child {margin-top: 0}
+.an {display: grid; grid-template-columns: 4.5rem 1fr; gap: 0 1rem; padding: 1rem 0; border-top: 1px solid var(--line)}
+.an p {margin: 0 0 .4rem}
+details {border-top: 1px solid var(--line)}
+summary {min-height: 56px; display: flex; align-items: center; font-weight: 600; cursor: pointer}
+details ul {margin: 0; padding: 0}
+details li {list-style: none; padding: .5rem 0; border-top: 1px solid var(--line)}
+
+/* Vidéo : rien n'est demandé à YouTube avant le clic */
+.video {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  padding: 0;
+  border: 0;
+  background: #000 center/cover;
+}
+.video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 84px;
+  height: 84px;
+  margin: auto;
+  border-radius: 50%;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6l9 6-9 6z'/%3E%3C/svg%3E") center/50% no-repeat;
+}
+.video span {position: absolute; inset: auto 0 0; padding: .7rem; background: #000a; color: #fff; font-size: 1rem}
+iframe {display: block; width: 100%; aspect-ratio: 16/9; border: 0}
+
+/* Newsletter */
+#nl {display: grid; gap: 1rem}
+#nl label {display: grid; gap: .3rem; font-weight: 600}
+#nl label small {font-weight: 400; font-size: 1rem; color: var(--soft)}
+#nl input:not([type=checkbox]) {
+  width: 100%;
+  min-height: 54px;
+  padding: .6rem .9rem;
+  border: 2px solid var(--soft);
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+#nl .ck {grid-template-columns: auto 1fr; align-items: start; gap: .8rem; font-weight: 400; font-size: 1rem}
+#nl .ck input {width: 28px; height: 28px; margin: .15rem 0 0; accent-color: var(--acc)}
+#nl .btn {justify-self: start}
+#nl p {margin: 0}
+.hp {position: absolute; left: -9999px}
+#nlmsg {min-height: 1.6em; font-weight: 600}
+
+/* Contact et bas de page */
+.mail {font-size: 1.2rem; overflow-wrap: anywhere}
+.liens {display: flex; flex-wrap: wrap; gap: 0 1.5rem}
+.liens a {min-height: 48px; display: inline-flex; align-items: center}
+
+/* Pages légales */
+.infos {display: grid; grid-template-columns: minmax(8rem, auto) 1fr; gap: .4rem 1rem; margin: 0}
+.infos dt {color: var(--soft)}
+.infos dd {margin: 0; overflow-wrap: anywhere}
+.a-completer {color: var(--acc); font-weight: 600}
+
+@media (min-width: 760px) {
+  body {padding-bottom: 0}
+  nav {position: static; padding: 0; border: 0; background: none}
+  nav a {min-height: 0; padding: .5rem .9rem; font-size: 1rem}
+  nav a[aria-current] {box-shadow: inset 0 -3px var(--acc)}
+}
+@media (max-width: 480px) {
+  .infos {grid-template-columns: 1fr; gap: 0}
+  .infos dd {margin-bottom: .8rem}
+}
+@media (prefers-reduced-motion: reduce) {
+  * {transition: none !important; animation: none !important; scroll-behavior: auto !important}
 }

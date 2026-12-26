@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  PAGE MENTIONS LÉGALES
+
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
+  - Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
+
+  Un bloc "rubrique" contient un titre, puis dans l'ordre voulu :
+  - texte       : un paragraphe
+  - ligne       : une ligne dans une liste à puces
+  - information : un intitulé et sa valeur
+
+  La balise "mail" est remplacée par l'adresse écrite dans contact.xml : laissez-la vide.
+
+  À COMPLÉTER AVANT LA MISE EN LIGNE
+  Tant qu'une balise "valeur" est vide, le site affiche "À compléter".
+  Si une information ne vous concerne pas, supprimez son bloc "information" en entier.
+-->
+<mentions>
+  <titre>
+    Mentions légales
+  </titre>
+
+  <rubrique>
+    <titre>
+      Éditeur du site
+    </titre>
+    <information>
+      <intitule>
+        Nom
+      </intitule>
+      <valeur>
+        Françoise Joudrier
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Adresse
+      </intitule>
+      <valeur>
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Téléphone
+      </intitule>
+      <valeur>
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        E-mail
+      </intitule>
+      <valeur>
+        <mail>
+        </mail>
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Numéro SIRET
+      </intitule>
+      <valeur>
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Directrice de la publication
+      </intitule>
+      <valeur>
+        Françoise Joudrier
+      </valeur>
+    </information>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Hébergeur
+    </titre>
+    <information>
+      <intitule>
+        Nom
+      </intitule>
+      <valeur>
+        GitHub, Inc. (service GitHub Pages)
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Adresse
+      </intitule>
+      <valeur>
+        88 Colin P. Kelly Jr. Street
+        San Francisco, CA 94107
+        États-Unis
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Téléphone
+      </intitule>
+      <valeur>
+        +1 (877) 448-4820
+      </valeur>
+    </information>
+    <information>
+      <intitule>
+        Contact
+      </intitule>
+      <valeur>
+        https://support.github.com
+      </valeur>
+    </information>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Droits d'auteur
+    </titre>
+    <texte>
+      Les peintures, les photographies et les textes présentés sur ce site sont protégés par le droit d'auteur (Code de la propriété intellectuelle). Toute reproduction ou représentation, totale ou partielle, sans autorisation écrite préalable est interdite (article L. 122-4).
+    </texte>
+    <texte>
+      Les citations et extraits de presse restent la propriété de leurs auteurs et éditeurs respectifs.
+    </texte>
+    <texte>
+      Pour toute demande d'autorisation, écrivez à
+      <mail>
+      </mail>
+      .
+    </texte>
+    <information>
+      <intitule>
+        Crédits photographiques
+      </intitule>
+      <valeur>
+      </valeur>
+    </information>
+  </rubrique>
+
+  <rubrique>
+    <titre>
+      Données personnelles et cookies
+    </titre>
+    <texte>
+      Le traitement de vos données personnelles est décrit dans la page « Politique de confidentialité », accessible en bas de chaque page.
+    </texte>
+  </rubrique>
+</mentions>

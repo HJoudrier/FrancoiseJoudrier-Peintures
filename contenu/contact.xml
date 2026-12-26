@@ -7,12 +7,12 @@
   - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
     décalé de deux espaces.
 
-  Ces informations sont reprises partout sur le site (menu, accueil, bas de page).
+  Ces informations sont reprises partout sur le site (contact, newsletter, pages légales).
   Pour ne plus afficher un réseau social, effacez son adresse et gardez ses balises.
 -->
 <contact>
   <titre>
-    CONTACT
+    Contact
   </titre>
 
   <mail>

@@ -8,6 +8,7 @@
     décalé de deux espaces.
   - Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
 
+  La balise "menu" contient le nom de la section dans le menu.
   Les articles s'affichent dans l'ordre de ce fichier, séparés par un trait.
 
   POUR AJOUTER UN ARTICLE
@@ -21,17 +22,25 @@
   POUR AJOUTER UNE VIDÉO
   Copiez le bloc "video" en entier et changez :
   - youtube : l'adresse de la page YouTube
+  - image   : l'image affichée avant la lecture, à déposer dans le dossier
+              images/video. Peut rester vide : le fond est alors noir.
   - legende : le texte affiché sous la vidéo
 -->
 <articles>
   <titre>
-    ARTICLES
+    Articles
   </titre>
+
+  <menu>
+    Presse
+  </menu>
 
   <video>
     <youtube>
       https://www.youtube.com/watch?v=YKcikMXKjqQ
     </youtube>
+    <image>
+    </image>
     <legende>
       Interview, Puls´Art 2019 - Pavillon Monod, Le Mans
     </legende>

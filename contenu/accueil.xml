@@ -11,7 +11,8 @@
   - image    : le nom du fichier, à déposer dans le dossier images/accueil.
                Écrivez-le exactement comme celui du fichier
                (majuscules et .JPG ou .jpg compris).
-  - nom      : le nom affiché sur l'image.
+  - description : ce que montre l'image, pour les personnes aveugles.
+  - nom      : le nom affiché en grand sous l'image.
   - activite : le texte affiché sous le nom.
 
   L'adresse mail se modifie dans le fichier contact.xml.
@@ -21,8 +22,12 @@
     image01.JPG
   </image>
 
+  <description>
+    Françoise Joudrier assise devant une de ses toiles, dans l'atelier
+  </description>
+
   <nom>
-    Françoise JOUDRIER
+    Françoise Joudrier
   </nom>
 
   <activite>

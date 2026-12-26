@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SECTION NEWSLETTER : le formulaire d'inscription.
+
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
+
+  LES BALISES
+  - formulaire  : l'adresse du formulaire Brevo, qui enregistre les inscriptions.
+                  Elle ressemble à https://xxxx.sibforms.com/serve/...
+                  Le fichier README.md explique comment l'obtenir.
+                  Tant qu'elle est vide, les inscriptions ne sont pas activées.
+  - texte       : la phrase de présentation.
+  - accord      : la phrase à côté de la case à cocher.
+  - information : les informations obligatoires sous le bouton (RGPD).
+
+  La balise "mail" est remplacée par l'adresse écrite dans contact.xml : laissez-la vide.
+-->
+<newsletter>
+  <titre>
+    Newsletter
+  </titre>
+
+  <formulaire>
+  </formulaire>
+
+  <texte>
+    Recevez des nouvelles de mes peintures et de mes expositions.
+  </texte>
+
+  <accord>
+    J'accepte de recevoir la newsletter de Françoise Joudrier. Mon adresse ne sert qu'à cela, et je peux me désinscrire à tout moment, par le lien présent dans chaque message ou en écrivant à
+    <mail>
+    </mail>
+    .
+  </accord>
+
+  <information>
+    Responsable du traitement : Françoise Joudrier. Vos données servent uniquement à vous envoyer la newsletter, avec votre accord, par l'intermédiaire du service Brevo. Seule l'adresse e-mail est obligatoire. Vous pouvez retirer votre accord, consulter, corriger ou faire effacer vos données en écrivant à
+    <mail>
+    </mail>
+    .
+  </information>
+</newsletter>
