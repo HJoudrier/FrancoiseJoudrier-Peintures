@@ -20,7 +20,14 @@ Chaque fichier commence par un mode d'emploi.
 ### Changer un texte
 1. Sur GitHub, ouvrez le dossier `contenu`, puis le fichier à modifier.
 2. Cliquez sur le crayon (« Edit this file »).
-3. Changez le texte **entre** les balises, sans toucher aux balises : `<titre>`**mon texte**`</titre>`
+3. Changez le texte sans toucher aux balises. Une balise est toujours seule sur sa ligne,
+   le texte s'écrit en dessous, décalé de deux espaces :
+
+   ```xml
+   <titre>
+     Mon texte
+   </titre>
+   ```
 4. Cliquez sur « Commit changes ». Le site est à jour après une ou deux minutes.
 
 ### Ajouter un tableau
@@ -30,9 +37,15 @@ Chaque fichier commence par un mode d'emploi.
 
 ```xml
 <tableau>
-  <titre>Fauteuil rouge</titre>
-  <miniature>fauteuil-petit.jpg</miniature>
-  <grande>fauteuil.jpg</grande>
+  <titre>
+    Fauteuil rouge
+  </titre>
+  <miniature>
+    fauteuil-petit.jpg
+  </miniature>
+  <grande>
+    fauteuil.jpg
+  </grande>
 </tableau>
 ```
 

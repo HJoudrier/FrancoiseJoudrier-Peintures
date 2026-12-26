@@ -2,165 +2,472 @@
 <!--
   SECTION ÉVÈNEMENTS : les expositions.
 
-  - Modifiez uniquement le texte entre les balises.
-  - Chaque <rubrique> a un <titre>, puis son contenu.
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
 
-  POUR AJOUTER UNE EXPOSITION À UNE ANNÉE EXISTANTE
-  Ajoutez une ligne dans le bloc de l'année (le texte dans <lieu> s'affiche en gras) :
-      <exposition><lieu>Nom de la galerie</lieu> - Ville FR</exposition>
+  POUR AJOUTER UNE EXPOSITION
+  Copiez un bloc "exposition" en entier et collez-le dans le bloc de son année.
+  Le lieu s'affiche en gras, suivi des détails.
 
   POUR AJOUTER UNE ANNÉE
-  Copiez un bloc <annee> ... </annee> en entier, collez-le à l'endroit voulu
-  et changez la date et les expositions.
+  Copiez un bloc "annee" en entier, collez-le à l'endroit voulu
+  et changez la date et les expositions. Exemple :
 
-  AUTRES CONTENUS D'UNE RUBRIQUE
-  - <ligne> : une ligne dans une liste (expositions collectives)
-  - <texte> : un texte simple. Un retour à la ligne dans le texte donne
-              un retour à la ligne sur le site.
+  <annee>
+    <date>
+      2027
+    </date>
+    <exposition>
+      <lieu>
+        Nom de la galerie
+      </lieu>
+      <details>
+        - Ville FR
+      </details>
+    </exposition>
+  </annee>
+
+  AUTRES CONTENUS D'UN BLOC "rubrique"
+  - titre : l'intitulé de la rubrique
+  - ligne : une ligne dans une liste (expositions collectives)
+  - texte : un texte simple. Un retour à la ligne dans le texte donne
+            un retour à la ligne sur le site.
 -->
 <evenements>
-  <titre>ÉVÈNEMENTS</titre>
+  <titre>
+    ÉVÈNEMENTS
+  </titre>
 
   <rubrique>
-    <titre>EXPOSITIONS / EXHIBITIONS :</titre>
+    <titre>
+      EXPOSITIONS / EXHIBITIONS :
+    </titre>
 
     <annee>
-      <date>2026</date>
-      <exposition><lieu>GALERIE CLAUDINE LEGRAND</lieu> Solo show - Paris 6eme FR</exposition>
+      <date>
+        2026
+      </date>
+      <exposition>
+        <lieu>
+          GALERIE CLAUDINE LEGRAND
+        </lieu>
+        <details>
+          Solo show - Paris 6eme FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2025</date>
-      <exposition><lieu>GALERIE LE DOMAINE PERDU</lieu> Solo show - Meyrals (24)</exposition>
+      <date>
+        2025
+      </date>
+      <exposition>
+        <lieu>
+          GALERIE LE DOMAINE PERDU
+        </lieu>
+        <details>
+          Solo show - Meyrals (24)
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2024</date>
-      <exposition><lieu>PARCOURS DE L'ART #30</lieu> Eglise des Célestins - Avignon 84 FR</exposition>
+      <date>
+        2024
+      </date>
+      <exposition>
+        <lieu>
+          PARCOURS DE L'ART #30
+        </lieu>
+        <details>
+          Eglise des Célestins - Avignon 84 FR
+        </details>
+      </exposition>
     </annee>
   </rubrique>
 
   <rubrique>
-    <titre>EXPOSITIONS PERSONNELLES 2010-2023 / SOLO EXHIBITIONS 2010-2023 :</titre>
+    <titre>
+      EXPOSITIONS PERSONNELLES 2010-2023 / SOLO EXHIBITIONS 2010-2023 :
+    </titre>
 
     <annee>
-      <date>2023</date>
-      <exposition><lieu>Galerie Claudine Legrand</lieu> - Paris 6eme FR</exposition>
-      <exposition><lieu>Château Alba "Donner à voir"</lieu> - Alba La Romaine (07) FR</exposition>
+      <date>
+        2023
+      </date>
+      <exposition>
+        <lieu>
+          Galerie Claudine Legrand
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Château Alba "Donner à voir"
+        </lieu>
+        <details>
+          - Alba La Romaine (07) FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2022</date>
-      <exposition><lieu>Galerie The Artistic Red Dot</lieu> - Parcé s/Sarthe (72) FR</exposition>
+      <date>
+        2022
+      </date>
+      <exposition>
+        <lieu>
+          Galerie The Artistic Red Dot
+        </lieu>
+        <details>
+          - Parcé s/Sarthe (72) FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2021</date>
-      <exposition><lieu>Galerie Claudine Legrand</lieu> - Paris 6eme FR</exposition>
+      <date>
+        2021
+      </date>
+      <exposition>
+        <lieu>
+          Galerie Claudine Legrand
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2020</date>
-      <exposition><lieu>Galerie Le Domaine Perdu</lieu> - Meyrals FR</exposition>
+      <date>
+        2020
+      </date>
+      <exposition>
+        <lieu>
+          Galerie Le Domaine Perdu
+        </lieu>
+        <details>
+          - Meyrals FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2019</date>
-      <exposition><lieu>Galerie Claudine Legrand</lieu> - Paris 6eme FR</exposition>
-      <exposition><lieu>Invitée d'honneur Puls'Art</lieu> - Pavillon Monod - Le Mans FR</exposition>
-      <exposition><lieu>Espace Frédérique Martiningo</lieu> - Chambéry(73) FR</exposition>
-      <exposition><lieu>Galerie Le Domaine Perdu</lieu> - Meyrals FR</exposition>
+      <date>
+        2019
+      </date>
+      <exposition>
+        <lieu>
+          Galerie Claudine Legrand
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Invitée d'honneur Puls'Art
+        </lieu>
+        <details>
+          - Pavillon Monod - Le Mans FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Espace Frédérique Martiningo
+        </lieu>
+        <details>
+          - Chambéry(73) FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Le Domaine Perdu
+        </lieu>
+        <details>
+          - Meyrals FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2016</date>
-      <exposition><lieu>Galerie Le Domaine Perdu</lieu> - Meyrals FR</exposition>
-      <exposition><lieu>Galerie Olivia Ganancia</lieu> - Paris 6eme FR</exposition>
+      <date>
+        2016
+      </date>
+      <exposition>
+        <lieu>
+          Galerie Le Domaine Perdu
+        </lieu>
+        <details>
+          - Meyrals FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Olivia Ganancia
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2015</date>
-      <exposition><lieu>Galerie l'Oeil Soleil</lieu> - Cliousclat (26) FR</exposition>
-      <exposition><lieu>Galerie Chantal Mélanson</lieu> - Annecy (73) FR</exposition>
+      <date>
+        2015
+      </date>
+      <exposition>
+        <lieu>
+          Galerie l'Oeil Soleil
+        </lieu>
+        <details>
+          - Cliousclat (26) FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Chantal Mélanson
+        </lieu>
+        <details>
+          - Annecy (73) FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2014</date>
-      <exposition><lieu>Galerie Art Espace</lieu> - La Rochelle FR</exposition>
-      <exposition><lieu>Galerie Le Domaine Perdu</lieu> - Meyrals FR</exposition>
-      <exposition><lieu>Galerie Olivia Ganancia</lieu> - Paris 6eme FR</exposition>
+      <date>
+        2014
+      </date>
+      <exposition>
+        <lieu>
+          Galerie Art Espace
+        </lieu>
+        <details>
+          - La Rochelle FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Le Domaine Perdu
+        </lieu>
+        <details>
+          - Meyrals FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Olivia Ganancia
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2013</date>
-      <exposition><lieu>Studios France 2 TV</lieu> - Plateau Thé ou Café - FR</exposition>
-      <exposition><lieu>Galerie Olivia Ganancia</lieu> - Paris 6eme FR</exposition>
+      <date>
+        2013
+      </date>
+      <exposition>
+        <lieu>
+          Studios France 2 TV
+        </lieu>
+        <details>
+          - Plateau Thé ou Café - FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Olivia Ganancia
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2012</date>
-      <exposition><lieu>Galerie l'Oeil Soleil</lieu> - Cliousclat (26) FR</exposition>
+      <date>
+        2012
+      </date>
+      <exposition>
+        <lieu>
+          Galerie l'Oeil Soleil
+        </lieu>
+        <details>
+          - Cliousclat (26) FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2011</date>
-      <exposition><lieu>Galerie le Salon Français des Arts (Olivia Ganancia)</lieu> - Paris 6ème FR</exposition>
-      <exposition><lieu>Galerie Le Domaine Perdu</lieu> - Meyrals FR</exposition>
+      <date>
+        2011
+      </date>
+      <exposition>
+        <lieu>
+          Galerie le Salon Français des Arts (Olivia Ganancia)
+        </lieu>
+        <details>
+          - Paris 6ème FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Le Domaine Perdu
+        </lieu>
+        <details>
+          - Meyrals FR
+        </details>
+      </exposition>
     </annee>
 
     <annee>
-      <date>2010</date>
-      <exposition><lieu>Galerie l'Oeil Soleil</lieu> - Cliousclat (26) FR</exposition>
-      <exposition><lieu>Galerie Olivia Ganancia</lieu> - Paris 6eme FR</exposition>
+      <date>
+        2010
+      </date>
+      <exposition>
+        <lieu>
+          Galerie l'Oeil Soleil
+        </lieu>
+        <details>
+          - Cliousclat (26) FR
+        </details>
+      </exposition>
+      <exposition>
+        <lieu>
+          Galerie Olivia Ganancia
+        </lieu>
+        <details>
+          - Paris 6eme FR
+        </details>
+      </exposition>
     </annee>
   </rubrique>
 
   <rubrique>
-    <titre>EXPOSITIONS COLLECTIVES 2007-2023/ GROUP EXHIBITIONS 2007-2023 :</titre>
-    <ligne>Château Alba - Alba la Romaine 07</ligne>
-    <ligne>Centre d'Art Y.Morin - Poêt Laval 26</ligne>
-    <ligne>Galerie The Artistic Red Dot - Parcé s/Sarthe 72</ligne>
-    <ligne>Fondation Taylor - Paris</ligne>
-    <ligne>Parcours de l'Art #26 - Cloître St Louis - Avignon 84 FR</ligne>
-    <ligne>Espace Martiningo - Chambéry 73 FR</ligne>
-    <ligne>MAC Chantal Mélanson - Tarascon 13 FR</ligne>
-    <ligne>Musée d'Art et d'Histoire-Couvent des Cordeliers (PRINTEMPS-ARLES-CONTEMPORAIN) / MAC Chantal Mélanson - Tarascon FR</ligne>
-    <ligne>Galerie Claudine Legrand - Paris 6ème</ligne>
-    <ligne>Galerie Olivia Ganancia - Paris 6ème</ligne>
-    <ligne>ArtFair Bruxelles - Galerie Olivia Ganancia, BE</ligne>
-    <ligne>Cité des Arts - Puls'Art - Le Mans FR</ligne>
-    <ligne>Galerie Art Espace - La Rochelle FR</ligne>
-    <ligne>Galerie Chantal Mélanson - Annecy FR</ligne>
-    <ligne>ArtFair New York - Galerie Olivia Ganancia USA</ligne>
-    <ligne>ArtFair Londres - Galerie Olivia Ganancia UK</ligne>
-    <ligne>Salon Comparaison/Art en Capital - Paris 6ème</ligne>
-    <ligne>Galerie L'Oeil Soleil - Cliousclat FR</ligne>
-    <ligne>ArtFair Paris - Galerie Olivia Ganancia</ligne>
-    <ligne>ArtFair Lille - Galerie Olivia Ganancia - FR</ligne>
-    <ligne>Salon de Lyon et du Sud-Est - Lyon FR</ligne>
-    <ligne>ArtFair Stockolm - Galerie Olivia Ganancia - SE</ligne>
-    <ligne>ArtFair Amsterdam - Galerie Olivia Ganancia - NL</ligne>
-    <ligne>Adelgallery - Lyon et Ménerbes FR</ligne>
-    <ligne>ArtFair New York - Galerie LivingWithArt – USA</ligne>
-    <ligne>Prieuré de Manthes - Manthes FR</ligne>
-    <ligne>L'Archipel sur le Lac - St Martin du Lac FR</ligne>
-    <ligne>Bazart (tournée itinérante, Paris, Lyon, Nantes, Strasbourg, Toulouse, Marseille..) FR</ligne>
-    <ligne>Galerie Berlioz - Sausset les Pins FR</ligne>
-    <ligne>Galerie Emiliani -La Bégude de Mazenc FR</ligne>
+    <titre>
+      EXPOSITIONS COLLECTIVES 2007-2023/ GROUP EXHIBITIONS 2007-2023 :
+    </titre>
+    <ligne>
+      Château Alba - Alba la Romaine 07
+    </ligne>
+    <ligne>
+      Centre d'Art Y.Morin - Poêt Laval 26
+    </ligne>
+    <ligne>
+      Galerie The Artistic Red Dot - Parcé s/Sarthe 72
+    </ligne>
+    <ligne>
+      Fondation Taylor - Paris
+    </ligne>
+    <ligne>
+      Parcours de l'Art #26 - Cloître St Louis - Avignon 84 FR
+    </ligne>
+    <ligne>
+      Espace Martiningo - Chambéry 73 FR
+    </ligne>
+    <ligne>
+      MAC Chantal Mélanson - Tarascon 13 FR
+    </ligne>
+    <ligne>
+      Musée d'Art et d'Histoire-Couvent des Cordeliers (PRINTEMPS-ARLES-CONTEMPORAIN) / MAC Chantal Mélanson - Tarascon FR
+    </ligne>
+    <ligne>
+      Galerie Claudine Legrand - Paris 6ème
+    </ligne>
+    <ligne>
+      Galerie Olivia Ganancia - Paris 6ème
+    </ligne>
+    <ligne>
+      ArtFair Bruxelles - Galerie Olivia Ganancia, BE
+    </ligne>
+    <ligne>
+      Cité des Arts - Puls'Art - Le Mans FR
+    </ligne>
+    <ligne>
+      Galerie Art Espace - La Rochelle FR
+    </ligne>
+    <ligne>
+      Galerie Chantal Mélanson - Annecy FR
+    </ligne>
+    <ligne>
+      ArtFair New York - Galerie Olivia Ganancia USA
+    </ligne>
+    <ligne>
+      ArtFair Londres - Galerie Olivia Ganancia UK
+    </ligne>
+    <ligne>
+      Salon Comparaison/Art en Capital - Paris 6ème
+    </ligne>
+    <ligne>
+      Galerie L'Oeil Soleil - Cliousclat FR
+    </ligne>
+    <ligne>
+      ArtFair Paris - Galerie Olivia Ganancia
+    </ligne>
+    <ligne>
+      ArtFair Lille - Galerie Olivia Ganancia - FR
+    </ligne>
+    <ligne>
+      Salon de Lyon et du Sud-Est - Lyon FR
+    </ligne>
+    <ligne>
+      ArtFair Stockolm - Galerie Olivia Ganancia - SE
+    </ligne>
+    <ligne>
+      ArtFair Amsterdam - Galerie Olivia Ganancia - NL
+    </ligne>
+    <ligne>
+      Adelgallery - Lyon et Ménerbes FR
+    </ligne>
+    <ligne>
+      ArtFair New York - Galerie LivingWithArt – USA
+    </ligne>
+    <ligne>
+      Prieuré de Manthes - Manthes FR
+    </ligne>
+    <ligne>
+      L'Archipel sur le Lac - St Martin du Lac FR
+    </ligne>
+    <ligne>
+      Bazart (tournée itinérante, Paris, Lyon, Nantes, Strasbourg, Toulouse, Marseille..) FR
+    </ligne>
+    <ligne>
+      Galerie Berlioz - Sausset les Pins FR
+    </ligne>
+    <ligne>
+      Galerie Emiliani -La Bégude de Mazenc FR
+    </ligne>
   </rubrique>
 
   <rubrique>
-    <titre>INTERVENTIONS / CONTRIBUTIONS :</titre>
-    <texte>2007 - 2008 Ecoles Piolenc (84) L'Enfance de l'Art</texte>
+    <titre>
+      INTERVENTIONS / CONTRIBUTIONS :
+    </titre>
+    <texte>
+      2007 - 2008 Ecoles Piolenc (84) L'Enfance de l'Art
+    </texte>
   </rubrique>
 
   <rubrique>
-    <titre>ILLUSTRATIONS :</titre>
-    <texte>Editions l'Ecole des Loisirs (collection Archimède) "Un moment lumineux"/Auteur JP Verdet</texte>
+    <titre>
+      ILLUSTRATIONS :
+    </titre>
+    <texte>
+      Editions l'Ecole des Loisirs (collection Archimède) "Un moment lumineux"/Auteur JP Verdet
+    </texte>
   </rubrique>
 
   <rubrique>
-    <titre>ACQUISITIONS :</titre>
+    <titre>
+      ACQUISITIONS :
+    </titre>
     <texte>
       FIAA Le Mans
       Mairie de Lyon

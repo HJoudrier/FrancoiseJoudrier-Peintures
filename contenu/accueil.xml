@@ -2,13 +2,30 @@
 <!--
   SECTION ACCUEIL : la grande image tout en haut du site.
 
-  - Modifiez uniquement le texte entre les balises, par exemple entre <nom> et </nom>.
-  - L'image doit être déposée dans le dossier images/accueil.
-    Écrivez son nom exactement comme celui du fichier (majuscules et .JPG ou .jpg compris).
-  - L'adresse mail se modifie dans le fichier contact.xml.
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
+
+  LES BALISES
+  - image    : le nom du fichier, à déposer dans le dossier images/accueil.
+               Écrivez-le exactement comme celui du fichier
+               (majuscules et .JPG ou .jpg compris).
+  - nom      : le nom affiché sur l'image.
+  - activite : le texte affiché sous le nom.
+
+  L'adresse mail se modifie dans le fichier contact.xml.
 -->
 <accueil>
-  <image>image01.JPG</image>
-  <nom>Françoise JOUDRIER</nom>
-  <activite>Peintures</activite>
+  <image>
+    image01.JPG
+  </image>
+
+  <nom>
+    Françoise JOUDRIER
+  </nom>
+
+  <activite>
+    Peintures
+  </activite>
 </accueil>

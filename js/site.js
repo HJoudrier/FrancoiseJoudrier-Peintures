@@ -28,32 +28,39 @@
     return element ? element.textContent.trim() : "";
   }
 
-  const MISE_EN_FORME = {lieu: "b", gras: "b", b: "b", italique: "i", i: "i"};
+  const MISE_EN_FORME = {gras: "b", b: "b", italique: "i", i: "i"};
 
   // Copie le texte d'une balise XML en gardant le gras, l'italique et les retours à la ligne.
+  // Dans le fichier, les balises <gras> et <italique> sont seules sur leur ligne : les retours
+  // à la ligne qui les entourent deviennent une espace, ou rien devant une ponctuation basse.
   function copierTexte(source, cible) {
     for (const noeud of source.childNodes) {
       if (noeud.nodeType === Node.TEXT_NODE || noeud.nodeType === Node.CDATA_SECTION_NODE) {
-        cible.append(noeud.data);
+        let texte = noeud.data;
+        if (noeud.previousSibling) texte = texte.replace(/^[ \t]*\n[ \t]*(?=([.,)\]…])?)/, (_, signe) => (signe ? "" : " "));
+        if (noeud.nextSibling) texte = texte.replace(/([(\[])?[ \t]*\n[ \t]*$/, (_, signe) => signe || " ");
+        cible.append(texte);
       } else if (noeud.nodeType === Node.ELEMENT_NODE) {
-        const format = MISE_EN_FORME[nomBalise(noeud)] || "span";
-        cible.append(copierTexte(noeud, document.createElement(format)));
+        const format = document.createElement(MISE_EN_FORME[nomBalise(noeud)] || "span");
+        cible.append(sansBlancs(copierTexte(noeud, format)));
       }
     }
     return cible;
+  }
+
+  // Enlève les blancs au début et à la fin d'un élément.
+  function sansBlancs(element) {
+    const {firstChild: debut, lastChild: fin} = element;
+    if (debut && debut.nodeType === Node.TEXT_NODE) debut.data = debut.data.trimStart();
+    if (fin && fin.nodeType === Node.TEXT_NODE) fin.data = fin.data.trimEnd();
+    return element;
   }
 
   // Paragraphe rempli avec le texte d'une balise XML, sans les blancs du début et de la fin.
   function paragraphe(source, classe, italique) {
     const p = creer("p", "texte-libre " + classe);
     const cible = italique ? p.appendChild(creer("i")) : p;
-    copierTexte(source, cible);
-    if (cible.firstChild && cible.firstChild.nodeType === Node.TEXT_NODE) {
-      cible.firstChild.data = cible.firstChild.data.trimStart();
-    }
-    if (cible.lastChild && cible.lastChild.nodeType === Node.TEXT_NODE) {
-      cible.lastChild.data = cible.lastChild.data.trimEnd();
-    }
+    sansBlancs(copierTexte(source, cible));
     return p;
   }
 
@@ -121,7 +128,7 @@
     const expositions = creer("p");
     enfants(xml, "exposition").forEach((e, i) => {
       if (i) expositions.append(creer("br"));
-      copierTexte(e, expositions);
+      expositions.append(creer("b", "", champ(e, "lieu")), " " + champ(e, "details"));
     });
     return creer("li", "", champ(xml, "date"), expositions);
   }

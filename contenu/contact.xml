@@ -2,13 +2,28 @@
 <!--
   SECTION CONTACT : l'adresse mail et les réseaux sociaux.
 
-  - Modifiez uniquement le texte entre les balises, par exemple entre <mail> et </mail>.
-  - Ces informations sont reprises partout sur le site (menu, accueil, bas de page).
-  - Pour ne plus afficher un réseau social, laissez sa balise vide : <facebook></facebook>
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
+
+  Ces informations sont reprises partout sur le site (menu, accueil, bas de page).
+  Pour ne plus afficher un réseau social, effacez son adresse et gardez ses balises.
 -->
 <contact>
-  <titre>CONTACT</titre>
-  <mail>francoise.joudrierverdet@gmail.com</mail>
-  <facebook>https://www.facebook.com/Fran%C3%A7oise-Joudrier-848472361950051/</facebook>
-  <instagram>https://www.instagram.com/francoisejoudrier1/?hl=fr%2F</instagram>
+  <titre>
+    CONTACT
+  </titre>
+
+  <mail>
+    francoise.joudrierverdet@gmail.com
+  </mail>
+
+  <facebook>
+    https://www.facebook.com/Fran%C3%A7oise-Joudrier-848472361950051/
+  </facebook>
+
+  <instagram>
+    https://www.instagram.com/francoisejoudrier1/?hl=fr%2F
+  </instagram>
 </contact>

@@ -2,29 +2,56 @@
 <!--
   SECTION ACTUALITÉS
 
-  - Modifiez uniquement le texte entre les balises.
-  - Pour ajouter une actualité, copiez un bloc <nouvelle> ... </nouvelle>,
-    collez-le à l'endroit voulu et changez son texte.
-  - Pour retirer une actualité, supprimez son bloc en entier.
+  RÈGLES POUR TOUS LES FICHIERS
+  - Modifiez uniquement le texte, jamais les balises (les mots entre < et >).
+  - Une balise est toujours seule sur sa ligne. Le texte s'écrit en dessous,
+    décalé de deux espaces.
   - Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
+
+  POUR AJOUTER UNE ACTUALITÉ
+  Copiez un bloc "nouvelle" en entier, collez-le à l'endroit voulu
+  et changez son texte. Exemple :
+
+  <nouvelle>
+    Exposition à Lyon
+    Mars 2027
+  </nouvelle>
+
+  POUR RETIRER UNE ACTUALITÉ : supprimez son bloc en entier.
 -->
 <actualites>
-  <titre>ACTUALITÉS</titre>
+  <titre>
+    ACTUALITÉS
+  </titre>
 
   <accroche>
     UN TRAVAIL QUI S'ENROULE ET SE DÉROULE AUTOUR DE L'INDIVIDU
     (élément d'un ensemble, d'une population)
   </accroche>
-  <citation>"Tous les jours je dois m'imaginer dans un jour blanc, ce sont les jours blancs, vides, vastes qui sont les plus nourrissants"</citation>
-  <auteur>F. Joudrier</auteur>
+
+  <citation>
+    "Tous les jours je dois m'imaginer dans un jour blanc, ce sont les jours blancs, vides, vastes qui sont les plus nourrissants"
+  </citation>
+
+  <auteur>
+    F. Joudrier
+  </auteur>
 
   <themes>
-    <theme>CORPS / ARCHITECTURES ANATOMIQUES (Tutti/Ronde/Fauteuil/Baignoire/Kimono/Trophée)</theme>
-    <theme>UN MONDE ENTIER DANS UNE IMAGE(petit paysage)</theme>
-    <theme>TOILES A TAPISSERIE(Fleurs/Oiseaux)</theme>
+    <theme>
+      CORPS / ARCHITECTURES ANATOMIQUES (Tutti/Ronde/Fauteuil/Baignoire/Kimono/Trophée)
+    </theme>
+    <theme>
+      UN MONDE ENTIER DANS UNE IMAGE(petit paysage)
+    </theme>
+    <theme>
+      TOILES A TAPISSERIE(Fleurs/Oiseaux)
+    </theme>
   </themes>
 
-  <nouvelle>PRIX FONDATION TAYLOR (Claire Combe 2020)</nouvelle>
+  <nouvelle>
+    PRIX FONDATION TAYLOR (Claire Combe 2020)
+  </nouvelle>
 
   <nouvelle>
     Centre d'art FIAA Le Mans (72)
