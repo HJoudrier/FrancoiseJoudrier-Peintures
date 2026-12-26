@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SECTION ARTICLES : la vidéo et les articles de presse.
+
+  - Modifiez uniquement le texte entre les balises.
+  - Les articles s'affichent dans l'ordre de ce fichier, séparés par un trait.
+
+  POUR AJOUTER UN ARTICLE
+  Copiez un bloc <article> ... </article>, collez-le à l'endroit voulu et changez son texte.
+  Toutes les balises d'un article sont facultatives :
+      <source>   : le magazine, le numéro, la date
+      <texte>    : un paragraphe
+      <citation> : un extrait, affiché en italique
+      <auteur>   : le nom de l'auteur, affiché à droite
+  Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
+
+  POUR AJOUTER UNE VIDÉO
+  Copiez le bloc <video> ... </video> et collez l'adresse de la page YouTube dans <youtube>.
+-->
+<articles>
+  <titre>ARTICLES</titre>
+
+  <video>
+    <youtube>https://www.youtube.com/watch?v=YKcikMXKjqQ</youtube>
+    <legende>Interview, Puls´Art 2019 - Pavillon Monod, Le Mans</legende>
+  </video>
+
+  <article>
+    <source>[magazine MIROIR DE L'ART, n°97, 2018]</source>
+  </article>
+
+  <article>
+    <source>[magazine MIROIR DE L'ART, Hors série 100 ARTISTES D'AUJOURD'HUI ET DE DEMAIN, 2016]</source>
+  </article>
+
+  <article>
+    <source>[magazine MIROIR DE L'ART, n°75, 2016]</source>
+  </article>
+
+  <article>
+    <source>[magazine ARTENSION, n° 132, Juillet/Août 2015]</source>
+    <auteur>
+      Christian Noorbergen
+      Critique d'art
+    </auteur>
+  </article>
+
+  <article>
+    <source>[Miroir de l'Art, n°60, Décembre/Janvier 2015]</source>
+    <texte>Coup de coeur de la Rédaction...</texte>
+    <auteur>
+      Ludovic Duhamel
+      Directeur publication et rédaction de la revue "Miroir de l'Art"
+    </auteur>
+  </article>
+
+  <article>
+    <source>[Brèv'Aralya, n°24, Novembre 2014]</source>
+    <texte>Françoise Joudrier, ses corps d'immensité</texte>
+    <auteur>
+      Christian Noorbergen
+      Critique d'art
+    </auteur>
+  </article>
+
+  <article>
+    <source>[Miroir de l'Art, n°54, Avril-Mai 2014]</source>
+    <texte>Zoom Françoise Joudrier</texte>
+    <citation>"Il n’y pas d’écriture sans rencontre. La rencontre avec la peinture de Françoise Joudrier a eu lieu voici quelques mois à la galerie Olivia Ganancia, à Paris. Je me souviens qu’au premier regard la série des fauteuils a cristallisé cet instant. Il faut dire qu’il y a dans ce fauteuil immobile qui envahit toute la toile une présence qui trouble et interroge. [...]"</citation>
+    <auteur>
+      Ludovic Duhamel
+      Directeur publication et rédaction de la revue "Miroir de l'Art"
+    </auteur>
+  </article>
+
+  <article>
+    <citation>"[...] Une manière où la spontanéité, l’imprévisibilité et l’inattendu sont tempérés par un instinct très sûr de la composition, où l’émotion garde le suc de sa sincérité. Dans les œuvres de Françoise Joudrier, des harmonies souvent sourdes et parfois éclatantes, peu de couleurs, mais beaucoup de nuances, des couleurs sombres où, fréquemment, les orangés et les rouges dominent — heureusement, chez elle, rien de systématique, voyez les blancs délicatement rosés de ses anges chus et les gris subtils de ses mésanges suspendues. Une matière, une pâte riche, physique, que des éclaboussures et des égratignures, des ruissellements, des bouchonnements, des frottements et des effleurements enrichissent. [...]"</citation>
+    <citation>"[...] Une peinture aussi loin du pittoresque, de l’art anecdotique que de l’art conceptuel (horrible oxymore). Françoise a faim d’images, elle vit d’images...d’impressions, et nous comble d’images… d’expressions. La pesanteur et la grâce : Françoise est peintre. Et, on l’aura compris, j’aime sa peinture. [...]"</citation>
+    <auteur>
+      Jean-Pierre Verdet
+      Astronome et historien de l’astronomie à l’Observatoire de Paris
+    </auteur>
+  </article>
+</articles>

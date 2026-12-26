@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SECTION ACTUALITÉS
+
+  - Modifiez uniquement le texte entre les balises.
+  - Pour ajouter une actualité, copiez un bloc <nouvelle> ... </nouvelle>,
+    collez-le à l'endroit voulu et changez son texte.
+  - Pour retirer une actualité, supprimez son bloc en entier.
+  - Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
+-->
+<actualites>
+  <titre>ACTUALITÉS</titre>
+
+  <accroche>
+    UN TRAVAIL QUI S'ENROULE ET SE DÉROULE AUTOUR DE L'INDIVIDU
+    (élément d'un ensemble, d'une population)
+  </accroche>
+  <citation>"Tous les jours je dois m'imaginer dans un jour blanc, ce sont les jours blancs, vides, vastes qui sont les plus nourrissants"</citation>
+  <auteur>F. Joudrier</auteur>
+
+  <themes>
+    <theme>CORPS / ARCHITECTURES ANATOMIQUES (Tutti/Ronde/Fauteuil/Baignoire/Kimono/Trophée)</theme>
+    <theme>UN MONDE ENTIER DANS UNE IMAGE(petit paysage)</theme>
+    <theme>TOILES A TAPISSERIE(Fleurs/Oiseaux)</theme>
+  </themes>
+
+  <nouvelle>PRIX FONDATION TAYLOR (Claire Combe 2020)</nouvelle>
+
+  <nouvelle>
+    Centre d'art FIAA Le Mans (72)
+    2027 (info à venir)
+  </nouvelle>
+</actualites>

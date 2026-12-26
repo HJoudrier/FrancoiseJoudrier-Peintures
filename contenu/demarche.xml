@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SECTION DÉMARCHE
+
+  - Modifiez uniquement le texte entre les balises.
+  - Chaque <partie> est séparée de la suivante par un trait horizontal.
+  - Dans une partie, vous pouvez mettre, dans l'ordre voulu :
+      <texte>    : un paragraphe
+      <citation> : une citation, affichée en italique
+      <auteur>   : le nom de l'auteur de la citation, affiché à droite
+  - Un retour à la ligne dans le texte donne un retour à la ligne sur le site.
+  - Pour mettre des mots en italique : <italique>mes mots</italique>
+    Pour les mettre en gras : <gras>mes mots</gras>
+-->
+<demarche>
+  <titre>DÉMARCHE</titre>
+
+  <partie>
+    <citation>" (...) le propre de tout effort créateur en matière d'art est d'habiller, justement, l'abstrait"</citation>
+    <auteur>Nathalie Sarraute (Interview)</auteur>
+  </partie>
+
+  <partie>
+    <texte>Utiliser la peinture dans une figuration composée de formes/sujets présentés inlassablement. Enfermer la peinture dans une figure particulière ...et penser qu'il se passe quelque chose dans le tableau</texte>
+    <texte>Françoise Joudrier est une peintre française contemporaine. Elle réalise une oeuvre qui mêle graphisme et peinture. Travail caractérisé par l'expression, la spontanéité, une désinvolture maitrisée. Elle développe une thématique existentielle axée sur le particularisme et l'individu. Son <italique>"WHO I Am"</italique> ne questionne pas, ne donne pas de réponse.. Il met en avant le simple témoignage d'être seul unique, particulier, singulier dans sa différence à l'autre, le corps, la vie. <italique>"Chacun se porte. Chacun porte sa vie. Je vis dans moi. C.est systémique > le corps la vie moi.. C'est le corps qui commence et finit l'histoire alors "</italique> Après des séries sur les Trophées Animaliers, Objets, elle se tourne vers "Les Architectures Anatomiques" (Fauteuil, Baignoire, Kimono) "Toiles à tapisserie" (fleurs, oiseaux) et les personnages avec les séries Ronde et Tutti. Depuis 2002, son travail est exposé en France et à l'étranger. En 2020, La Fondation Taylor lui décerne le Prix Claire Combes.</texte>
+    <citation>"Belle, sobre et vraie peinture, décantée et classieuse, retenue et discrète, dense et souterraine. (...) Il n'y a pas d'échappatoire. Saisissant face à face."</citation>
+    <auteur>Christian Noorbergen</auteur>
+  </partie>
+
+  <partie>
+    <citation>
+      "Quant arrête t on le geste ?
+      Quant sait on que c'est fini, qu'on a rendu visible l'infini ?
+      Qu'il ne faut plus y toucher ?
+      Qu'un pas de plus guillotinnerait la grâce ?"
+    </citation>
+    <auteur>Anne Monteil Bauer</auteur>
+  </partie>
+</demarche>

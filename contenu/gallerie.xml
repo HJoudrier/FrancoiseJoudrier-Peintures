@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SECTION PEINTURES : la galerie des tableaux.
+
+  Chaque tableau est un bloc qui commence par <tableau> et finit par </tableau>.
+  Les tableaux s'affichent sur le site dans l'ordre de ce fichier.
+
+  POUR AJOUTER UN TABLEAU
+  1. Déposez la grande image dans le dossier images/grandes.
+  2. Si vous en avez une, déposez la petite image dans le dossier images/miniatures.
+  3. Copiez un bloc <tableau> ... </tableau> ci-dessous, collez-le à l'endroit voulu
+     et changez les noms des images.
+
+  POUR RETIRER UN TABLEAU : supprimez son bloc en entier.
+
+  LES BALISES
+  - <titre>     : le titre affiché sous le tableau. Peut rester vide.
+  - <miniature> : la petite image affichée dans la galerie. Peut rester vide :
+                  la grande image est alors affichée en réduit.
+  - <grande>    : la grande image, affichée quand on clique. Obligatoire.
+
+  Écrivez les noms des images exactement comme ceux des fichiers
+  (majuscules et .JPG ou .jpg compris).
+-->
+<gallerie>
+  <titre>PEINTURES</titre>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image02.JPG</miniature>
+    <grande>image02.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image03.JPG</miniature>
+    <grande>image03.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image04.JPG</miniature>
+    <grande>image04.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image05.JPG</miniature>
+    <grande>image05.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image06.JPG</miniature>
+    <grande>image06.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image07.JPG</miniature>
+    <grande>image07.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image08.JPG</miniature>
+    <grande>image08.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image09.JPG</miniature>
+    <grande>image09.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image10.JPG</miniature>
+    <grande>image10.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image11.JPG</miniature>
+    <grande>image11.JPG</grande>
+  </tableau>
+
+  <tableau>
+    <titre></titre>
+    <miniature>image12.JPG</miniature>
+    <grande>image12.JPG</grande>
+  </tableau>
+
+</gallerie>
