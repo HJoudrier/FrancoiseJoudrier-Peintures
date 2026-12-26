@@ -44,7 +44,7 @@
         Données
       </intitule>
       <valeur>
-        Adresse e-mail (obligatoire), prénom et nom (facultatifs), date de l'inscription et de sa confirmation
+        Adresse e-mail (obligatoire), prénom et nom (facultatifs), date de la demande et de sa confirmation
       </valeur>
     </information>
     <information>
@@ -60,7 +60,7 @@
         Base légale
       </intitule>
       <valeur>
-        Votre consentement (article 6.1.a du RGPD). Vous pouvez le retirer à tout moment, par le lien de désinscription présent dans chaque message ou par e-mail.
+        Votre consentement (article 6.1.a du RGPD), confirmé par e-mail. Vous pouvez le retirer à tout moment, par le lien de désinscription présent dans chaque message ou par e-mail.
       </valeur>
     </information>
     <information>
@@ -68,7 +68,7 @@
         Durée de conservation
       </intitule>
       <valeur>
-        Jusqu'à votre désinscription et, au plus tard, trois ans après votre dernier contact. L'adresse d'une personne désinscrite peut être conservée dans une liste d'opposition, dans le seul but de ne plus lui écrire.
+        Jusqu'à votre désinscription et, au plus tard, trois ans après la confirmation de votre inscription. Une demande non confirmée est supprimée après 30 jours.
       </valeur>
     </information>
     <information>
@@ -76,7 +76,7 @@
         Destinataires
       </intitule>
       <valeur>
-        Françoise Joudrier et son prestataire d'envoi, Brevo (SAS, 17 rue Salneuve, 75017 Paris), qui agit comme sous-traitant. Brevo indique héberger les données dans l'Union européenne. Si l'un de ses propres prestataires intervient hors de l'Union européenne, le transfert est encadré par les clauses contractuelles types de la Commission européenne.
+        Françoise Joudrier. Les données sont enregistrées dans Google Sheets et les messages sont envoyés avec Gmail, des services de Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irlande). Google peut traiter des données aux États-Unis, dans le cadre du Data Privacy Framework.
       </valeur>
     </information>
   </rubrique>

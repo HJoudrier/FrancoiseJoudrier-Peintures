@@ -194,10 +194,10 @@ details li {list-style: none; padding: .5rem 0; border-top: 1px solid var(--line
 iframe {display: block; width: 100%; aspect-ratio: 16/9; border: 0}
 
 /* Newsletter */
-#nl {display: grid; gap: 1rem}
-#nl label {display: grid; gap: .3rem; font-weight: 600}
-#nl label small {font-weight: 400; font-size: 1rem; color: var(--soft)}
-#nl input:not([type=checkbox]) {
+.nl {display: grid; gap: 1rem}
+.nl label {display: grid; gap: .3rem; font-weight: 600}
+.nl label small {font-weight: 400; font-size: 1rem; color: var(--soft)}
+.nl input:not([type=checkbox]) {
   width: 100%;
   min-height: 54px;
   padding: .6rem .9rem;
@@ -207,12 +207,13 @@ iframe {display: block; width: 100%; aspect-ratio: 16/9; border: 0}
   color: inherit;
   font: inherit;
 }
-#nl .ck {grid-template-columns: auto 1fr; align-items: start; gap: .8rem; font-weight: 400; font-size: 1rem}
-#nl .ck input {width: 28px; height: 28px; margin: .15rem 0 0; accent-color: var(--acc)}
-#nl .btn {justify-self: start}
-#nl p {margin: 0}
+.nl .ck {grid-template-columns: auto 1fr; align-items: start; gap: .8rem; font-weight: 400; font-size: 1rem}
+.nl .ck input {width: 28px; height: 28px; margin: .15rem 0 0; accent-color: var(--acc)}
+.nl + .nl {margin-top: 3rem}
+.nl .btn {justify-self: start}
+.nl p {margin: 0}
 .hp {position: absolute; left: -9999px}
-#nlmsg {min-height: 1.6em; font-weight: 600}
+.nl .nl-message {min-height: 1.6em; font-weight: 600}
 
 /* Contact et bas de page */
 .mail {font-size: 1.2rem; overflow-wrap: anywhere}

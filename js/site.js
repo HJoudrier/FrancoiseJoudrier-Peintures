@@ -224,46 +224,66 @@
 
   // ---------- Newsletter ----------
 
-  function afficherNewsletter(xml, zone) {
-    zone.append(...enfants(xml, "texte").map((e) => paragraphe(e)));
-    const formulaire = document.getElementById("nl");
-    const message = document.getElementById("nlmsg");
-    const bouton = formulaire.querySelector("button");
-    enfants(xml, "accord").forEach((e) => sansBlancs(copierTexte(e, document.getElementById("nl-accord"))));
-    enfants(xml, "information").forEach((e) => document.getElementById("nl-information").append(paragraphe(e)));
-
-    // Seule une adresse de formulaire Brevo est acceptée.
+  // Adresse du script Google (voir newsletter/google-apps-script.gs), ou "" si elle n'est pas renseignée.
+  function adresseNewsletter(xml) {
     const adresse = champ(xml, "formulaire");
-    const active = /^https:\/\/([\w-]+\.)?sibforms\.com\/serve\/[\w-]+$/.test(adresse);
-    if (active) formulaire.action = adresse;
+    return /^https:\/\/script\.google\.com\/(a\/)?macros\/[\w./-]+\/exec$/.test(adresse) ? adresse : "";
+  }
 
+  // Affiche un formulaire et l'envoie au script Google. "messages" : textes affichés selon la réponse.
+  function activerFormulaire(id, adresse, action, messages) {
+    const formulaire = document.getElementById(id);
+    const message = formulaire.querySelector(".nl-message");
+    const bouton = formulaire.querySelector("button");
     formulaire.addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (!active) {
-        message.textContent = "L'inscription n'est pas encore activée sur ce site. Vous pouvez écrire à l'adresse indiquée dans Contact.";
+      if (!adresse) {
+        message.textContent = "La newsletter n'est pas encore activée sur ce site. Vous pouvez écrire à l'adresse indiquée dans Contact.";
         return;
       }
+      const donnees = new URLSearchParams(new FormData(formulaire));
+      donnees.set("action", action);
       bouton.disabled = true;
       message.textContent = "Envoi en cours…";
       try {
-        const reponse = await fetch(adresse + "?isAjax=1", {method: "POST", body: new URLSearchParams(new FormData(formulaire))});
-        const resultat = await reponse.json();
-        if (resultat.success) {
-          formulaire.reset();
-          message.textContent = "Merci ! Ouvrez l'e-mail que vous allez recevoir et cliquez sur le lien pour confirmer votre inscription.";
-        } else {
-          message.textContent = "L'inscription n'a pas été acceptée. Vérifiez votre adresse e-mail et réessayez.";
-        }
+        const reponse = await fetch(adresse, {method: "POST", body: donnees});
+        const {ok} = await reponse.json();
+        message.textContent = ok ? messages.ok : messages.refus;
+        if (ok) formulaire.reset();
       } catch (erreur) {
-        if (navigator.onLine) {
-          formulaire.submit(); // réponse illisible par le script : on passe par la page de Brevo
-        } else {
-          message.textContent = "L'envoi n'a pas fonctionné. Vérifiez votre connexion et réessayez.";
-        }
+        console.error(erreur);
+        message.textContent = "Nous n'avons pas pu vérifier l'envoi. Réessayez dans quelques minutes ou écrivez à l'adresse indiquée dans Contact.";
       }
       bouton.disabled = false;
     });
     formulaire.hidden = false;
+  }
+
+  function afficherNewsletter(xml, zone) {
+    zone.append(...enfants(xml, "texte").map((e) => paragraphe(e)));
+    enfants(xml, "accord").forEach((e) => sansBlancs(copierTexte(e, document.getElementById("nl-accord"))));
+    enfants(xml, "information").forEach((e) => document.getElementById("nl-information").append(paragraphe(e)));
+    activerFormulaire("nl", adresseNewsletter(xml), "inscrire", {
+      ok: "Merci ! Ouvrez l'e-mail que vous allez recevoir et cliquez sur le lien pour confirmer votre inscription.",
+      refus: "L'inscription n'a pas été acceptée. Vérifiez votre adresse e-mail et réessayez."
+    });
+  }
+
+  // Page newsletter.html : confirmation (avec le code reçu par e-mail) et désinscription.
+  function afficherGestionNewsletter(xml) {
+    const adresse = adresseNewsletter(xml);
+    const code = new URLSearchParams(location.search).get("code");
+    if (code) {
+      document.querySelector("#nl-confirmation [name=code]").value = code;
+      activerFormulaire("nl-confirmation", adresse, "confirmer", {
+        ok: "Merci ! Votre inscription est confirmée.",
+        refus: "Ce lien n'est plus valable. Vous pouvez vous inscrire à nouveau sur le site."
+      });
+    }
+    activerFormulaire("nl-desinscription", adresse, "desinscrire", {
+      ok: "C'est fait. Si cette adresse était inscrite, elle a été supprimée.",
+      refus: "La désinscription n'a pas fonctionné. Vérifiez votre adresse e-mail et réessayez."
+    });
   }
 
   // ---------- Peintures ----------
@@ -368,6 +388,7 @@
     {fichier: "evenements", id: "evenements", afficher: afficherEvenements},
     {fichier: "articles", id: "articles", afficher: afficherArticles},
     {fichier: "newsletter", id: "newsletter", afficher: afficherNewsletter},
+    {fichier: "newsletter", id: "gestion-newsletter", afficher: afficherGestionNewsletter},
     {fichier: "mentions-legales", id: "mentions-legales", afficher: afficherPageLegale},
     {fichier: "confidentialite", id: "confidentialite", afficher: afficherPageLegale}
   ];

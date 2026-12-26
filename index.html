@@ -71,17 +71,16 @@
   <section id="newsletter" class="w">
     <h2>Newsletter</h2>
     <div class="contenu"></div>
-    <form id="nl" method="post" hidden>
-      <label>Adresse e-mail<input type="email" name="EMAIL" autocomplete="email" inputmode="email" required></label>
-      <label><span>Prénom <small>(facultatif)</small></span><input name="PRENOM" autocomplete="given-name"></label>
-      <label><span>Nom <small>(facultatif)</small></span><input name="NOM" autocomplete="family-name"></label>
-      <input class="hp" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="locale" value="fr">
-      <label class="ck"><input type="checkbox" required><span id="nl-accord"></span></label>
+    <form id="nl" class="nl" method="post" hidden>
+      <label>Adresse e-mail<input type="email" name="email" autocomplete="email" inputmode="email" required></label>
+      <label><span>Prénom <small>(facultatif)</small></span><input name="prenom" autocomplete="given-name"></label>
+      <label><span>Nom <small>(facultatif)</small></span><input name="nom" autocomplete="family-name"></label>
+      <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="ck"><input type="checkbox" name="accord" value="oui" required><span id="nl-accord"></span></label>
       <button class="btn" type="submit">Je m'inscris</button>
-      <p id="nlmsg" role="status"></p>
+      <p class="nl-message" role="status"></p>
       <div id="nl-information" class="petit soft"></div>
-      <p class="petit soft"><a href="confidentialite.html">Politique de confidentialité</a></p>
+      <p class="liens petit soft"><a href="confidentialite.html">Politique de confidentialité</a><a href="newsletter.html">Se désinscrire</a></p>
     </form>
   </section>
 </main>

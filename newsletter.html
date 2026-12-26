@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Newsletter – Françoise Joudrier</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
+</head>
+
+<body>
+
+<!-- Page ouverte par le lien de confirmation (newsletter.html?code=...) et le lien de désinscription -->
+<header>
+  <a class="nom" href="index.html">Françoise Joudrier</a>
+  <nav aria-label="Menu principal">
+    <a href="index.html">Retour au site</a>
+  </nav>
+</header>
+
+<main>
+  <p id="message" class="w" hidden></p>
+  <noscript><p class="w">Activez JavaScript pour afficher le contenu de ce site.</p></noscript>
+
+  <section id="gestion-newsletter" class="w">
+    <h2>Newsletter</h2>
+    <div class="contenu"></div>
+    <form id="nl-confirmation" class="nl" method="post" hidden>
+      <h3>Confirmer votre inscription</h3>
+      <input type="hidden" name="code">
+      <button class="btn" type="submit">Confirmer mon inscription</button>
+      <p class="nl-message" role="status"></p>
+    </form>
+    <form id="nl-desinscription" class="nl" method="post" hidden>
+      <h3>Se désinscrire</h3>
+      <label>Adresse e-mail<input type="email" name="email" autocomplete="email" inputmode="email" required></label>
+      <button class="btn" type="submit">Me désinscrire</button>
+      <p class="nl-message" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer id="contact" class="w">
+  <div class="contenu"></div>
+  <p class="liens petit soft"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></p>
+</footer>
+
+</body>
+</html>

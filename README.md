@@ -65,28 +65,49 @@ Chaque fichier commence par un mode d'emploi.
 Dans `contenu/mentions-legales.xml`, remplissez les valeurs vides : adresse, téléphone, numéro SIRET
 et crédits photographiques. Tant qu'elles sont vides, le site affiche « À compléter ».
 
-## Activer la newsletter (une seule fois)
+## Activer la newsletter (une seule fois, environ 15 minutes)
 
-Les inscriptions sont gérées par [Brevo](https://www.brevo.com/fr/), un service français.
+Les inscriptions arrivent dans un fichier Google Sheets de votre Google Drive. C'est gratuit.
 
-1. Créez un compte gratuit sur Brevo et validez votre adresse d'expéditeur.
-2. Créez une liste de contacts nommée « Newsletter ».
-3. Créez un **formulaire d'inscription** relié à cette liste :
-   - champs : e-mail, `PRENOM` et `NOM`, ces deux derniers **non obligatoires** ;
-   - **sans** captcha et **sans** case à cocher (elle est déjà sur le site) ;
-   - confirmation : choisissez l'**e-mail de double confirmation** (« double opt-in »).
-4. À l'étape de partage, copiez l'adresse du formulaire : `https://xxxx.sibforms.com/serve/...`
-   (dans le code HTML proposé, c'est le texte entre guillemets après `action=`).
-5. Collez-la dans `contenu/newsletter.xml`, sous la balise `<formulaire>`.
-6. Testez avec votre propre adresse : vous devez recevoir un e-mail de confirmation, puis apparaître
-   dans la liste Brevo avec votre prénom et votre nom.
+1. Sur [drive.google.com](https://drive.google.com), créez un fichier Google Sheets nommé « Inscriptions newsletter ».
+   Ne le partagez avec personne d'autre que vous : il contient des données personnelles.
+2. Dans ce fichier : **Extensions > Apps Script**. Effacez le code présent et collez tout le contenu
+   du fichier `newsletter/google-apps-script.gs`. Enregistrez.
+3. En haut de l'écran, choisissez la fonction **installer** et cliquez sur **Exécuter**. Autorisez l'accès
+   (si Google affiche « application non validée » : Paramètres avancés, puis Accéder au projet).
+4. **Déployer > Nouveau déploiement**, roue dentée > **Application Web**.
+   « Exécuter en tant que » : **Moi**. « Qui a accès » : **Tout le monde**. Cliquez sur Déployer.
+5. Copiez l'**URL de l'application Web** (elle finit par `/exec`) et collez-la dans
+   `contenu/newsletter.xml`, sous la balise `<formulaire>`.
+6. Testez avec votre propre adresse : inscription, e-mail de confirmation, bouton « Confirmer »,
+   puis désinscription. Vérifiez à chaque étape la feuille « Inscriptions ».
+
+Si vous modifiez le script : **Déployer > Gérer les déploiements > crayon > Nouvelle version**.
+
+### Envoyer une newsletter
+1. Dans le fichier Google Sheets : menu **Newsletter > Adresses pour l'envoi**. Copiez les adresses
+   (seules les personnes ayant confirmé y figurent).
+2. Dans Gmail, collez-les dans le champ **« Cci »**, jamais dans « À » ou « Cc » :
+   sinon chaque inscrit verrait l'adresse des autres.
+3. Terminez **toujours** le message par ces lignes, exigées par la loi :
+
+   ```
+   Françoise Joudrier - https://francoisejoudrier-peintures.fr
+   Vous recevez ce message car vous êtes inscrit(e) à ma newsletter.
+   Pour vous désinscrire : https://francoisejoudrier-peintures.fr/newsletter.html
+   ```
+
+Recopiez les adresses à chaque envoi, pour ne pas écrire à une personne désinscrite.
+Un compte Gmail gratuit est limité à environ 500 destinataires par jour, et à 100 e-mails
+de confirmation par jour.
 
 ### À respecter pour rester en règle (RGPD)
-- N'ajoutez jamais une adresse à la liste sans l'accord de la personne.
-- Envoyez toujours la newsletter **depuis Brevo** : le lien de désinscription y est ajouté.
-  N'utilisez pas Gmail avec toutes les adresses en « À » ou « Cc ».
-- Une fois par an, supprimez les contacts sans activité depuis trois ans.
-- Répondez sous un mois à toute demande d'accès ou de suppression.
+- N'ajoutez jamais une adresse à la feuille sans l'accord de la personne.
+- Protégez le compte Google avec la validation en deux étapes.
+- Répondez sous un mois à toute demande d'accès ou de suppression. Pour supprimer quelqu'un,
+  supprimez sa ligne.
+- Le RGPD demande un contrat de sous-traitance avec Google. Il est proposé avec Google Workspace (payant) ;
+  avec un compte Gmail gratuit, ce point reste à vérifier.
 - Si vous ajoutez un outil au site (statistiques, boutique, autre vidéo...), mettez à jour
   `contenu/confidentialite.xml`. Certains outils imposent un bandeau de consentement.
 
@@ -103,6 +124,7 @@ python3 -m http.server
 
 - `contenu/` : les textes et la liste des images
 - `images/accueil`, `images/grandes`, `images/miniatures`, `images/video` : les images
-- `index.html`, `mentions-legales.html`, `confidentialite.html`, `css/style.css` : la mise en page
+- `index.html`, `newsletter.html`, `mentions-legales.html`, `confidentialite.html`, `css/style.css` : la mise en page
+- `newsletter/` : le script à installer dans Google Sheets
 - `polices/` : la police Hanken Grotesk (licence libre OFL), hébergée ici pour ne rien envoyer à Google
 - `js/site.js` : lit les fichiers XML et remplit la page

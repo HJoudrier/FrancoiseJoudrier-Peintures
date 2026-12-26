@@ -8,8 +8,8 @@
     décalé de deux espaces.
 
   LES BALISES
-  - formulaire  : l'adresse du formulaire Brevo, qui enregistre les inscriptions.
-                  Elle ressemble à https://xxxx.sibforms.com/serve/...
+  - formulaire  : l'adresse du script Google, qui enregistre les inscriptions.
+                  Elle ressemble à https://script.google.com/macros/s/.../exec
                   Le fichier README.md explique comment l'obtenir.
                   Tant qu'elle est vide, les inscriptions ne sont pas activées.
   - texte       : la phrase de présentation.
@@ -38,7 +38,7 @@
   </accord>
 
   <information>
-    Responsable du traitement : Françoise Joudrier. Vos données servent uniquement à vous envoyer la newsletter, avec votre accord, par l'intermédiaire du service Brevo. Seule l'adresse e-mail est obligatoire. Vous pouvez retirer votre accord, consulter, corriger ou faire effacer vos données en écrivant à
+    Responsable du traitement : Françoise Joudrier. Vos données servent uniquement à vous envoyer la newsletter, avec votre accord. Elles sont enregistrées dans Google Sheets. Seule l'adresse e-mail est obligatoire. Vous pouvez retirer votre accord, consulter, corriger ou faire effacer vos données en écrivant à
     <mail>
     </mail>
     .
